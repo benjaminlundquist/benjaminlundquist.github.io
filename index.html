@@ -21,33 +21,33 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="hero-pattern" aria-hidden="true"></div>
+    <section class="hero" aria-labelledby="home-title">
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="location-dot"></span> GIS &amp; REMOTE SENSING</p>
-          <h1>Benjamin<br>Lundquist<span class="accent">.</span></h1>
-          <p class="hero-subtitle">Exploring the world through spatial data.</p>
-          <p class="hero-description">Master's student at Lund University with an interest in spatial analysis, environmental change and geospatial programming.</p>
-          <a class="button button-light" href="#projects">Explore my projects <span aria-hidden="true">↘</span></a>
+          <h1 id="home-title">Benjamin<br>Lundquist</h1>
+          <p class="hero-subtitle">GIS &amp; Remote Sensing</p>
+          <p class="hero-description">Master's student at Lund University, working with spatial data, environmental change and geospatial analysis.</p>
+          <a class="button button-light" href="#projects">View selected work <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-map" aria-hidden="true">
-          <div class="map-grid"></div>
-          <div class="contours"></div>
-          <div class="map-crosshair">+</div>
-          <div class="map-scale"><span></span> <span></span> <span></span></div>
-          <div class="map-north">N <span>↑</span></div>
-        </div>
+        <figure class="hero-figure">
+          <!-- Add your own map as images/hero.jpg. Adjust the image alt text and caption to describe your actual map. -->
+          <div class="hero-map">
+            <div class="hero-placeholder">
+              <strong>Map to be added</strong>
+              <small>images/hero.jpg</small>
+            </div>
+            <img src="images/hero.jpg" alt="Featured map from Benjamin Lundquist's GIS portfolio" onerror="this.style.display='none'">
+          </div>
+          <figcaption>Featured cartography</figcaption>
+        </figure>
       </div>
     </section>
 
     <section id="projects" class="container section">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">PORTFOLIO</p>
           <h2>Selected projects</h2>
         </div>
-        <p>Spatial analysis, cartography and environmental applications.</p>
       </div>
 
       <div class="project-grid">
@@ -135,8 +135,7 @@
     <section class="about-section" id="about">
       <div class="container about-grid">
         <div>
-          <p class="eyebrow">ABOUT</p>
-          <h2>A geographical perspective.</h2>
+          <h2>About me</h2>
           <p>I hold a Bachelor's degree in Geography from the University of Gothenburg and am pursuing further studies in GIS and remote sensing at Lund University.</p>
           <p>I'm interested in applying geospatial methods to environmental challenges, urban accessibility and evidence-based spatial planning.</p>
         </div>
@@ -150,9 +149,9 @@
     </section>
 
     <section class="container contact-section" id="contact">
-      <div><p class="eyebrow">CONTACT</p><h2>Let's connect.</h2><p>Interested in GIS, research or geospatial opportunities.</p></div>
+      <div><h2>Contact</h2><p>Interested in GIS, research or geospatial opportunities.</p></div>
       <div class="contact-links">
-        <!-- Replace YOUR_USERNAME with your actual GitHub username if needed. -->
+        <!-- Verify this is your actual GitHub username. -->
         <a class="button button-dark" href="https://github.com/benjaminlundquist">GitHub <span aria-hidden="true">↗</span></a>
         <!-- After uploading your CV as cv.pdf, remove the comment around the following link:
         <a class="button button-outline" href="cv.pdf">Download CV <span aria-hidden="true">↓</span></a>
