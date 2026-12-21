@@ -1,0 +1,50 @@
+PREVIOUS DRAFTS (not shown on site until you add maps)
+
+<article class="project-card featured">
+          <div class="project-visual groundwater">
+            <div class="map-placeholder"><span>MAP PREVIEW</span><strong>Groundwater potential</strong><small>images/groundwater.jpg</small></div>
+            <img src="images/groundwater.jpg" alt="Groundwater potential mapping project" loading="lazy" onerror="this.style.display='none'">
+          </div>
+          <div class="project-content">
+            <div class="tags"><span>GIS</span><span>Raster analysis</span><span>MCDA</span></div>
+            <h3>Groundwater Potential Mapping</h3>
+            <p>Reproducing thematic criteria maps for a groundwater potential assessment and examining differences in spatial input data.</p>
+            <details>
+              <summary>Project details</summary>
+              <div class="details-content">
+                <p><strong>Methods:</strong> DEM processing, terrain analysis, georeferencing, digitisation and raster harmonisation.</p>
+                <p><strong>Tools:</strong> ArcGIS Pro.</p>
+                <!-- Add study area, data sources, your individual contribution, results and map credits here. -->
+              </div>
+            </details>
+          </div>
+        </article>
+
+<article class="project-card">
+          <div class="project-visual glacier">
+            <div class="map-placeholder"><span>MAP PREVIEW</span><strong>Glacier retreat</strong><small>images/glacier.jpg</small></div>
+            <img src="images/glacier.jpg" alt="Remote sensing analysis of Vatnajökull glacier" loading="lazy" onerror="this.style.display='none'">
+          </div>
+          <div class="project-content">
+            <div class="tags"><span>Remote sensing</span><span>Landsat</span></div>
+            <h3>Glacier Retreat in Iceland</h3>
+            <p>Exploring changes in the spatial extent of Vatnajökull using multitemporal satellite imagery.</p>
+            <details>
+              <summary>Project details</summary>
+              <div class="details-content"><p><strong>Methods:</strong> Temporal comparison of Landsat imagery.</p><p><strong>Tools:</strong> Google Earth Engine.</p></div>
+            </details>
+          </div>
+        </article>
+
+<article class="project-card">
+          <div class="project-visual fieldwork">
+            <div class="map-placeholder"><span>PROJECT IMAGE</span><strong>Environmental field research</strong><small>images/fieldwork.jpg</small></div>
+            <img src="images/fieldwork.jpg" alt="Environmental fieldwork in Messinia, Greece" loading="lazy" onerror="this.style.display='none'">
+          </div>
+          <div class="project-content">
+            <div class="tags"><span>Fieldwork</span><span>Environmental GIS</span></div>
+            <h3>Environmental Research in Greece</h3>
+            <p>Field-based environmental monitoring and spatial data analysis at the Navarino Environmental Observatory.</p>
+            <details><summary>Project details</summary><div class="details-content"><p><strong>Activities:</strong> Water and soil monitoring, field data processing and mapping.</p><p><strong>Tools:</strong> QGIS and Excel.</p></div></details>
+          </div>
+        </article>

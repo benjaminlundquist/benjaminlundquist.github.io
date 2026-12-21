@@ -116,3 +116,33 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .79r
   .contact-links { margin-top: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Original map plates. Keep full map, legend and credits visible. */
+.hero-map { display: block; aspect-ratio: auto; background: #fff; padding: 0; border: 1px solid var(--line); }
+.hero-map img { display: block; position: static; width: 100%; height: auto; background: #fff; }
+.map-link { display: block; background: #fff; border: 1px solid var(--line); cursor: zoom-in; overflow: hidden; }
+.map-link img { display: block; width: 100%; height: auto; }
+.map-link:hover { border-color: var(--blue); }
+.plate-caption { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 5px 16px; }
+.plate-caption a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.real-projects { display: grid; grid-template-columns: minmax(0, 1fr); gap: 38px; }
+.real-projects .project-card { border-bottom: 1px solid var(--line); padding-bottom: 38px; }
+.real-projects .project-card:last-child { border-bottom: 0; padding-bottom: 0; }
+.real-projects .featured { grid-column: auto; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.real-projects .project-content { padding: 0; }
+.real-projects .project-content h3 { font-size: clamp(1.65rem, 3vw, 2.25rem); }
+.real-projects .project-content > p { margin-bottom: 13px; }
+.real-projects .project-content details { margin-top: 10px; }
+.project-plate { margin: 0; min-width: 0; }
+.project-network { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); align-items: center; gap: clamp(28px, 6vw, 80px); }
+.project-network .project-plate { max-width: 480px; width: 100%; justify-self: end; }
+.project-solar { display: grid; gap: 25px; }
+.project-solar .project-content { max-width: 780px; }
+.map-pair { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr); gap: 22px; align-items: start; }
+@media (max-width: 760px) {
+  .real-projects .featured, .project-network, .map-pair { display: grid; grid-template-columns: 1fr; gap: 18px; }
+  .project-network .project-plate { max-width: 100%; }
+  .real-projects .project-card { padding-bottom: 28px; }
+  .real-projects .featured .project-plate { order: 1; }
+  .real-projects .featured .project-content { order: 0; }
+}
