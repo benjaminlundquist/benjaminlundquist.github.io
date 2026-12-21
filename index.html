@@ -30,15 +30,10 @@
           <a class="button button-light" href="#projects">View selected work <span aria-hidden="true">↓</span></a>
         </div>
         <figure class="hero-figure">
-          <!-- Add your own map as images/hero.jpg. Adjust the image alt text and caption to describe your actual map. -->
-          <div class="hero-map">
-            <div class="hero-placeholder">
-              <strong>Map to be added</strong>
-              <small>images/hero.jpg</small>
-            </div>
-            <img src="images/hero.jpg" alt="Featured map from Benjamin Lundquist's GIS portfolio" onerror="this.style.display='none'">
-          </div>
-          <figcaption>Featured cartography</figcaption>
+          <a class="hero-map map-link" href="images/green-space-proximity.webp" target="_blank" rel="noopener" aria-label="Open full-size green space proximity map in a new tab">
+            <img src="images/green-space-proximity.webp" alt="Side-by-side maps of proximity to public green spaces in Nässjö and Södertälje, with distance zones from 0 to 500 metres." width="2048" height="1447">
+          </a>
+          <figcaption class="plate-caption"><span>Green space proximity · Nässjö and Södertälje</span><a href="#proximity">View project ↓</a></figcaption>
         </figure>
       </div>
     </section>
@@ -50,83 +45,81 @@
         </div>
       </div>
 
-      <div class="project-grid">
-        <!-- Replace the files in images/ with your own maps. The placeholders disappear automatically when the images exist. -->
-        <article class="project-card featured">
-          <div class="project-visual groundwater">
-            <div class="map-placeholder"><span>MAP PREVIEW</span><strong>Groundwater potential</strong><small>images/groundwater.jpg</small></div>
-            <img src="images/groundwater.jpg" alt="Groundwater potential mapping project" loading="lazy" onerror="this.style.display='none'">
-          </div>
+      <div class="project-grid real-projects">
+
+        <article class="project-card featured" id="proximity">
+          <figure class="project-plate">
+            <a class="map-link" href="images/green-space-proximity.webp" target="_blank" rel="noopener" aria-label="Open full-size green space proximity map in a new tab">
+              <img src="images/green-space-proximity.webp" alt="Public green spaces and five distance bands, 0 to 500 metres, in Nässjö and Södertälje." width="2048" height="1447" loading="lazy">
+            </a>
+            <figcaption class="plate-caption"><span>Proximity zones in two Swedish towns</span><a href="images/green-space-proximity.webp" target="_blank" rel="noopener">Full map ↗</a></figcaption>
+          </figure>
           <div class="project-content">
-            <div class="tags"><span>GIS</span><span>Raster analysis</span><span>MCDA</span></div>
-            <h3>Groundwater Potential Mapping</h3>
-            <p>Reproducing thematic criteria maps for a groundwater potential assessment and examining differences in spatial input data.</p>
+            <div class="tags"><span>Python</span><span>Geoprocessing</span><span>Population analysis</span></div>
+            <h3>Proximity Population Estimator</h3>
+            <p>A GIS tool for estimating the population within different distance bands of features such as public green spaces.</p>
+            <p>The example compares proximity to green spaces in Nässjö and Södertälje, using five 100-metre distance bands up to 500 metres.</p>
             <details>
               <summary>Project details</summary>
               <div class="details-content">
-                <p><strong>Methods:</strong> DEM processing, terrain analysis, georeferencing, digitisation and raster harmonisation.</p>
-                <p><strong>Tools:</strong> ArcGIS Pro.</p>
-                <!-- Add study area, data sources, your individual contribution, results and map credits here. -->
+                <p><strong>Approach:</strong> Generate proximity zones, combine them with gridded population data and estimate the population in each zone.</p>
+                <p><strong>Tools:</strong> Python and ArcGIS Pro.</p>
+                <!-- Add a link to the tool or repository and an example of its population output when ready. -->
               </div>
             </details>
           </div>
         </article>
 
-        <article class="project-card">
-          <div class="project-visual glacier">
-            <div class="map-placeholder"><span>MAP PREVIEW</span><strong>Glacier retreat</strong><small>images/glacier.jpg</small></div>
-            <img src="images/glacier.jpg" alt="Remote sensing analysis of Vatnajökull glacier" loading="lazy" onerror="this.style.display='none'">
-          </div>
+        <article class="project-card project-network" id="network">
           <div class="project-content">
-            <div class="tags"><span>Remote sensing</span><span>Landsat</span></div>
-            <h3>Glacier Retreat in Iceland</h3>
-            <p>Exploring changes in the spatial extent of Vatnajökull using multitemporal satellite imagery.</p>
+            <div class="tags"><span>Network analysis</span><span>Accessibility</span><span>ArcGIS Pro</span></div>
+            <h3>School Accessibility in Skövde</h3>
+            <p>Mapping cycling travel times to upper secondary schools in Skövde municipality. The map shows network-based service areas at 15-minute intervals, extending to 60 minutes.</p>
             <details>
               <summary>Project details</summary>
-              <div class="details-content"><p><strong>Methods:</strong> Temporal comparison of Landsat imagery.</p><p><strong>Tools:</strong> Google Earth Engine.</p></div>
+              <div class="details-content">
+                <p><strong>Method:</strong> Travel-time service area analysis along a transport network.</p>
+                <p><strong>Map date:</strong> 14 May 2025.</p>
+                <p><strong>Source:</strong> Lantmäteriet; additional basemap credits shown on the map.</p>
+              </div>
             </details>
           </div>
+          <figure class="project-plate">
+            <a class="map-link" href="images/skovde-cycling.webp" target="_blank" rel="noopener" aria-label="Open full-size cycling travel-time map in a new tab">
+              <img src="images/skovde-cycling.webp" alt="Cycling travel-time zones from 0 to 60 minutes around upper secondary schools in Skövde, with municipality boundary and legend." width="1447" height="2048" loading="lazy">
+            </a>
+            <figcaption class="plate-caption"><span>Cycling travel times, Skövde</span><a href="images/skovde-cycling.webp" target="_blank" rel="noopener">Full map ↗</a></figcaption>
+          </figure>
         </article>
 
-        <article class="project-card">
-          <div class="project-visual green-space">
-            <div class="map-placeholder"><span>MAP PREVIEW</span><strong>Green space accessibility</strong><small>images/accessibility.jpg</small></div>
-            <img src="images/accessibility.jpg" alt="Network-based accessibility map showing urban green spaces" loading="lazy" onerror="this.style.display='none'">
-          </div>
+        <article class="project-card project-solar" id="mcda">
           <div class="project-content">
-            <div class="tags"><span>Network analysis</span><span>Python</span></div>
-            <h3>Urban Green Space Accessibility</h3>
-            <p>A work-in-progress workflow for analysing access to green areas along a transport network.</p>
+            <div class="tags"><span>MCDA</span><span>WLC</span><span>Raster analysis</span></div>
+            <h3>Solar Farm Suitability in Skåne</h3>
+            <p>A spatial multi-criteria decision analysis (MCDA) of potential solar farm locations in Skåne, Sweden.</p>
             <details>
               <summary>Project details</summary>
-              <div class="details-content"><p><strong>Approach:</strong> Network-based service areas and integration with population grids.</p><p><strong>Tools:</strong> ArcGIS Pro; Python workflow in development.</p></div>
+              <div class="details-content">
+                <p><strong>Criteria:</strong> Distance to roads, urban areas and powerlines, elevation and solar radiation.</p>
+                <p><strong>Methods:</strong> Criterion normalisation, weighted linear combination (WLC) and constraint masking.</p>
+                <p><strong>Output:</strong> A suitability raster ranging from 0.25 to 0.94 in the mapped classes; constrained areas shown separately.</p>
+                <p><strong>Tools:</strong> ArcGIS Pro.</p>
+              </div>
             </details>
           </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-visual suitability">
-            <div class="map-placeholder"><span>MAP PREVIEW</span><strong>Spatial suitability</strong><small>images/suitability.jpg</small></div>
-            <img src="images/suitability.jpg" alt="Spatial multi-criteria suitability map" loading="lazy" onerror="this.style.display='none'">
-          </div>
-          <div class="project-content">
-            <div class="tags"><span>Decision support</span><span>WLC</span></div>
-            <h3>Spatial Suitability Analysis</h3>
-            <p>Combining spatial criteria and constraints to investigate the suitability of locations.</p>
-            <details><summary>Project details</summary><div class="details-content"><p><strong>Methods:</strong> Criterion normalisation, weighted linear combination and constraint masking.</p><p><strong>Tools:</strong> ArcGIS Pro.</p></div></details>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-visual fieldwork">
-            <div class="map-placeholder"><span>PROJECT IMAGE</span><strong>Environmental field research</strong><small>images/fieldwork.jpg</small></div>
-            <img src="images/fieldwork.jpg" alt="Environmental fieldwork in Messinia, Greece" loading="lazy" onerror="this.style.display='none'">
-          </div>
-          <div class="project-content">
-            <div class="tags"><span>Fieldwork</span><span>Environmental GIS</span></div>
-            <h3>Environmental Research in Greece</h3>
-            <p>Field-based environmental monitoring and spatial data analysis at the Navarino Environmental Observatory.</p>
-            <details><summary>Project details</summary><div class="details-content"><p><strong>Activities:</strong> Water and soil monitoring, field data processing and mapping.</p><p><strong>Tools:</strong> QGIS and Excel.</p></div></details>
+          <div class="map-pair">
+            <figure class="project-plate">
+              <a class="map-link" href="images/solar-criteria.webp" target="_blank" rel="noopener" aria-label="Open full-size solar farm criterion maps in a new tab">
+                <img src="images/solar-criteria.webp" alt="Five normalised solar farm suitability criterion maps of Skåne: roads, urban areas, powerlines, elevation and solar radiation." width="1447" height="2048" loading="lazy">
+              </a>
+              <figcaption class="plate-caption"><span>Normalised criteria</span><a href="images/solar-criteria.webp" target="_blank" rel="noopener">Full map ↗</a></figcaption>
+            </figure>
+            <figure class="project-plate">
+              <a class="map-link" href="images/solar-suitability.webp" target="_blank" rel="noopener" aria-label="Open full-size solar farm suitability map in a new tab">
+                <img src="images/solar-suitability.webp" alt="Solar farm suitability map of Skåne using weighted linear combination, with five suitability classes and constraint areas." width="2048" height="1596" loading="lazy">
+              </a>
+              <figcaption class="plate-caption"><span>Weighted suitability map</span><a href="images/solar-suitability.webp" target="_blank" rel="noopener">Full map ↗</a></figcaption>
+            </figure>
           </div>
         </article>
       </div>
