@@ -146,3 +146,11 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .79r
   .real-projects .featured .project-plate { order: 1; }
   .real-projects .featured .project-content { order: 0; }
 }
+
+/* NEO internship: two matching landscape plates. */
+.project-neo { display: grid; gap: 25px; }
+.project-neo .project-content { max-width: 780px; }
+.neo-maps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) {
+  .neo-maps { grid-template-columns: 1fr; }
+}

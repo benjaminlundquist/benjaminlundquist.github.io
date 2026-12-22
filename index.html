@@ -31,7 +31,7 @@
         </div>
         <figure class="hero-figure">
           <a class="hero-map map-link" href="images/green-space-proximity.webp" target="_blank" rel="noopener" aria-label="Open full-size green space proximity map in a new tab">
-            <img src="images/green-space-proximity.webp" alt="Side-by-side maps of proximity to public green spaces in Nässjö and Södertälje, with distance zones from 0 to 500 metres." width="2048" height="1447">
+            <img src="images/green-space-proximity.webp" alt="Green space proximity maps of Nässjö and Södertälje with charts of estimated population by distance zone." width="1123" height="717">
           </a>
           <figcaption class="plate-caption"><span>Green space proximity · Nässjö and Södertälje</span><a href="#proximity">View project ↓</a></figcaption>
         </figure>
@@ -50,21 +50,22 @@
         <article class="project-card featured" id="proximity">
           <figure class="project-plate">
             <a class="map-link" href="images/green-space-proximity.webp" target="_blank" rel="noopener" aria-label="Open full-size green space proximity map in a new tab">
-              <img src="images/green-space-proximity.webp" alt="Public green spaces and five distance bands, 0 to 500 metres, in Nässjö and Södertälje." width="2048" height="1447" loading="lazy">
+              <img src="images/green-space-proximity.webp" alt="Green space proximity maps and doughnut charts showing the estimated population in each distance zone in Nässjö and Södertälje." width="1123" height="717" loading="lazy">
             </a>
-            <figcaption class="plate-caption"><span>Proximity zones in two Swedish towns</span><a href="images/green-space-proximity.webp" target="_blank" rel="noopener">Full map ↗</a></figcaption>
+            <figcaption class="plate-caption"><span>Proximity zones and estimated population</span><a href="images/green-space-proximity.webp" target="_blank" rel="noopener">Full map ↗</a></figcaption>
           </figure>
           <div class="project-content">
             <div class="tags"><span>Python</span><span>Geoprocessing</span><span>Population analysis</span></div>
             <h3>Proximity Population Estimator</h3>
             <p>A GIS tool for estimating the population within different distance bands of features such as public green spaces.</p>
-            <p>The example compares proximity to green spaces in Nässjö and Södertälje, using five 100-metre distance bands up to 500 metres.</p>
+            <p>The example compares proximity to green spaces in Nässjö and Södertälje, using distance bands of 100 metres up to 500 metres and charts of the estimated population by zone.</p>
             <details>
               <summary>Project details</summary>
               <div class="details-content">
                 <p><strong>Approach:</strong> Generate proximity zones, combine them with gridded population data and estimate the population in each zone.</p>
                 <p><strong>Tools:</strong> Python and ArcGIS Pro.</p>
-                <!-- Add a link to the tool or repository and an example of its population output when ready. -->
+                <p><strong>Example result:</strong> Of the estimated population represented in the charts, 66.0% in Nässjö and 90.9% in Södertälje fall within the 0–100 m zone.</p>
+                <!-- Add a link to the tool or repository when ready. -->
               </div>
             </details>
           </div>
@@ -119,6 +120,37 @@
                 <img src="images/solar-suitability.webp" alt="Solar farm suitability map of Skåne using weighted linear combination, with five suitability classes and constraint areas." width="2048" height="1596" loading="lazy">
               </a>
               <figcaption class="plate-caption"><span>Weighted suitability map</span><a href="images/solar-suitability.webp" target="_blank" rel="noopener">Full map ↗</a></figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="project-card project-neo" id="neo">
+          <div class="project-content">
+            <div class="tags"><span>Research assistant</span><span>Fieldwork</span><span>Environmental GIS</span></div>
+            <h3>Soil Monitoring in Olive Orchards — Greece</h3>
+            <p>As part of my research assistant internship at the Navarino Environmental Observatory (NEO) in Messinia, Greece, I contributed to field-based environmental monitoring and spatial analysis.</p>
+            <p>These maps visualise soil moisture and soil temperature measurements from an irrigation experiment on 30 June 2025, including measurements in irrigated and rainfed olive orchards.</p>
+            <details>
+              <summary>Project details</summary>
+              <div class="details-content">
+                <p><strong>Role:</strong> Research assistant intern, summer 2025.</p>
+                <p><strong>Work:</strong> Field data collection, processing of soil measurements and cartographic visualisation.</p>
+                <p><strong>Tools:</strong> QGIS and Excel.</p>
+                <p><strong>Note:</strong> The soil moisture maps use separate class ranges for irrigated and rainfed plots.</p>
+              </div>
+            </details>
+          </div>
+          <div class="map-pair neo-maps">
+            <figure class="project-plate">
+              <a class="map-link" href="images/neo-soil-moisture.webp" target="_blank" rel="noopener" aria-label="Open full-size soil moisture map in a new tab">
+                <img src="images/neo-soil-moisture.webp" alt="Soil moisture measurements in irrigated and rainfed olive orchards in Messinia, Greece, collected 30 June 2025." width="1753" height="1240" loading="lazy">
+              </a>
+              <figcaption class="plate-caption"><span>Soil moisture · 30 June 2025</span><a href="images/neo-soil-moisture.webp" target="_blank" rel="noopener">Full map ↗</a></figcaption>
+            </figure>
+            <figure class="project-plate">
+              <a class="map-link" href="images/neo-soil-temperature.webp" target="_blank" rel="noopener" aria-label="Open full-size soil temperature map in a new tab">
+                <img src="images/neo-soil-temperature.webp" alt="Spatial pattern of soil temperature measurements in an olive orchard during the irrigation experiment on 30 June 2025." width="1753" height="1240" loading="lazy">
+              </a>
+              <figcaption class="plate-caption"><span>Soil temperature · 30 June 2025</span><a href="images/neo-soil-temperature.webp" target="_blank" rel="noopener">Full map ↗</a></figcaption>
             </figure>
           </div>
         </article>
